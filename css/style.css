@@ -1,0 +1,141 @@
+body {
+    background-color: #f8fafc;
+    font-family: "Inter", sans-serif;
+    color: #1e293b;
+}
+
+.btn-indigo {
+    background-color: #6366f1;
+    color: white;
+    font-weight: 500;
+    border-radius: 8px;
+    padding: 0.5rem 1.25rem;
+    border: none;
+}
+
+.btn-indigo:hover {
+    background-color: #6366f1;
+    color: white;
+}
+
+.c-btn{
+    background-color: #F3F4F6;
+    color: black;
+    font-weight: 500;
+    border-radius: 8px;
+    padding: 0.5rem 1.25rem;
+    translate: all 0.2s;
+}
+
+.c-btn:hover {
+    background-color: #E5E7EB;
+    color: black;
+}
+
+.logo-icon {
+    background-color: #6366f1;
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+.navbar button.btn-link i{
+    padding: 10px;
+    width: 50px;
+    transition: .2s all;
+}
+
+.navbar button.btn-link i:hover{
+    background-color: #d3deed;
+    border-radius: 10px;
+    color: black;
+}
+
+.main-container{
+    top: 100px;
+}
+
+.stat-card {
+    border-radius: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    background: white;
+}
+.icon-box {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-container {
+    position: relative;
+}
+.search-icon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #d3deed;
+}
+.search-input {
+    padding-left: 45px;
+    height: 50px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    background-color: white;
+}
+.search-input:focus {
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+    border-color: #6366f1;
+}
+
+.side-panel {
+    border-radius: 16px;
+}
+
+.empty-icon-box i {
+    color:#b7bec2 ;
+}
+.empty-icon-box {
+    background-color: #eaecee;
+    width: 70px;
+    height: 70px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.avatar-placeholder {
+    width: 90px;
+    height: 90px;
+    background-color: #3b82f6;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.custom-input {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 0.65rem 1rem;
+}
+.custom-input:focus {
+    background-color: #f8fafc;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+    border-color: #6366f1;
+}
+.custom-checkbox .form-check-input:checked {
+    background-color: #6366f1;
+    border-color: #6366f1;
+}
+
+
